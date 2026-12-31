@@ -1,0 +1,17 @@
+[package]
+name = "fs-format-csv"
+description = "CSV (RFC 4180) and its tab and semicolon variants as a format package of the table: text in, a checked rectangular table of text cells out, and back; every limit is told by the caller, every refusal is a word"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[dependencies]
+# Foreign crate, used as it is and never forked; pinned exactly (follow upstream in small steps).
+csv = "=1.4.0"
+
+[lints]
+workspace = true
